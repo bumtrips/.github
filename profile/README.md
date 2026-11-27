@@ -30,6 +30,10 @@ The [marketing site](https://bumtrips.com) is a static, zero-framework HTML/CSS/
 - WCAG 2.1 AA: skip links, focus rings, `prefers-contrast`, `forced-colors`, `prefers-reduced-motion`, safe-area insets
 - Ten visual themes with timed/scroll `AUTO` mode and `LOCK` persistence
 
+## Built & managed by
+
+[studio2201](https://studio2201.com).
+
 ## Contact
 
 Open an issue on [beatniks-bumtrips-bullshit](https://github.com/bumtrips/beatniks-bumtrips-bullshit/issues/new/choose).
